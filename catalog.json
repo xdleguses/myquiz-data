@@ -1,9 +1,13 @@
 {
-  "version": 1,
+  "version": 2,
   "quizzes": [
     {
       "id": 11555,
       "name": "Вирусология",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 199,
       "hash": "8e5224d3bf7945571a840a68b6266b05f1144c26c050f26ff015ee1b1bcc16b1",
       "file": "quizzes/quiz_11555.json",
@@ -12,6 +16,10 @@
     {
       "id": 11544,
       "name": "Зоонозы",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 145,
       "hash": "aa39244b51bf306344bfbe587e57899f773fd7c810d5826bbd53cd527f73bed6",
       "file": "quizzes/quiz_11544.json",
@@ -20,14 +28,22 @@
     {
       "id": 11548,
       "name": "Кишечные и респираторные бактериальные инфекции",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 198,
       "hash": "4b72003d1b7d428f526a730444861b6815aeace349e7c3cf9b7f647c85ce97bb",
       "file": "quizzes/quiz_11548.json",
-      "sizeMb": 0.14
+      "sizeMb": 0.13
     },
     {
       "id": 11547,
       "name": "Патогенные кокки, клостридии и спирохеты",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 241,
       "hash": "5a94581cec5f11c10ab163603183507d189fc2f5e0fe2c2ce665acc4a8465b11",
       "file": "quizzes/quiz_11547.json",
@@ -36,6 +52,10 @@
     {
       "id": 11565,
       "name": "Рисунки и препараты к экзамену по микробиологии",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 80,
       "hash": "de10fa0aa0f10bc64b0683f89818406e260877418538261153fbaad24062439f",
       "file": "quizzes/quiz_11565.json",
@@ -44,6 +64,10 @@
     {
       "id": 11578,
       "name": "Морфология микроорганизмов",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 100,
       "hash": "682f49579e7a542058e08fa2bd646d30d2069ebf397e166c1b8a0ecadec27772",
       "file": "quizzes/quiz_11578.json",
@@ -52,6 +76,10 @@
     {
       "id": 11549,
       "name": "Учение об инфекции и общая иммунология",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 202,
       "hash": "e53f72c2483d5c3f85e7a57d7490c33fb159cb733fb7da627d5e93e15030880b",
       "file": "quizzes/quiz_11549.json",
@@ -60,6 +88,10 @@
     {
       "id": 11600,
       "name": "Учение об инфекции и общая иммунология стомат",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 62,
       "hash": "f4b9a5339349f9ff788915751dae9f7a0fa8d37927a233b89eb1d4c5301da904",
       "file": "quizzes/quiz_11600.json",
@@ -68,6 +100,10 @@
     {
       "id": 11576,
       "name": "Физиология и генетика микроорганизмов. Факторы внешней среды",
+      "section": "Микробиология",
+      "sectionDescription": "",
+      "course": "2 курс. Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 198,
       "hash": "7d34a33875a43cc474b6e61b9987345cfb9a23f709654022f752f90696ca7226",
       "file": "quizzes/quiz_11576.json",
@@ -76,6 +112,10 @@
     {
       "id": 11583,
       "name": "Белки",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 72,
       "hash": "aea36d293970e6aa8967573f27d6d13ddd2076e9f0a2cdaa5bcb4462d406a2d4",
       "file": "quizzes/quiz_11583.json",
@@ -84,6 +124,10 @@
     {
       "id": 11553,
       "name": "Биохимия межклеточного матрикса",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 69,
       "hash": "781001ed9cea0f7ae06e8789f20aca4130aa902c23bbe3d7805bbc1d58672bc4",
       "file": "quizzes/quiz_11553.json",
@@ -92,6 +136,10 @@
     {
       "id": 11459,
       "name": "Матричные биосинтезы",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 200,
       "hash": "d269d8ed41f9331e696469d402e6c71ccf87a809f22c83dbb9e46d5828c26a4f",
       "file": "quizzes/quiz_11459.json",
@@ -100,6 +148,10 @@
     {
       "id": 11477,
       "name": "Мембраны",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 118,
       "hash": "984bd459225e8c9f9c5cb78d7c00e31445c48598dfbeab5e1061b76eb9b03897",
       "file": "quizzes/quiz_11477.json",
@@ -108,6 +160,10 @@
     {
       "id": 11517,
       "name": "Обмен углеводов",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 312,
       "hash": "411300ebf2d2cd32717965beea3508e2d722172243058167df7ece58a388e0ff",
       "file": "quizzes/quiz_11517.json",
@@ -116,6 +172,10 @@
     {
       "id": 11554,
       "name": "Ферменты",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 144,
       "hash": "c70c3c950188725c2dff7c0825051a3e571923dd21ed566ce098f126e709d561",
       "file": "quizzes/quiz_11554.json",
@@ -124,6 +184,10 @@
     {
       "id": 11486,
       "name": "Энергетические процессы",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 168,
       "hash": "3544ddb95ffa1a1e71c833c3403ec3111dde19cd45b0fd8edfcf72d3bcc38ed7",
       "file": "quizzes/quiz_11486.json",
@@ -132,14 +196,22 @@
     {
       "id": 11581,
       "name": "Гормоны",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 292,
       "hash": "23c537973a5c3af594d7754398239d4fecb487e45ac5960ac80caaa530e6ada1",
       "file": "quizzes/quiz_11581.json",
-      "sizeMb": 0.23
+      "sizeMb": 0.22
     },
     {
       "id": 11623,
       "name": "Детоксикация",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 37,
       "hash": "6891bbdc151fab6722ded6e020844d9f7381975443f14a0ddd749f9223b6fdd6",
       "file": "quizzes/quiz_11623.json",
@@ -148,6 +220,10 @@
     {
       "id": 11624,
       "name": "Кровь",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 60,
       "hash": "f45eeaa44065a016f6b601a504bceadfb38d8a8f84e01fc3c8e9e64b4844e985",
       "file": "quizzes/quiz_11624.json",
@@ -156,6 +232,10 @@
     {
       "id": 11575,
       "name": "Липиды",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 303,
       "hash": "bbc12080c5be69cbfbaeeb8e8fc34f2ce01beb3f9b1825a5d8b144f7978b04e2",
       "file": "quizzes/quiz_11575.json",
@@ -164,6 +244,10 @@
     {
       "id": 11552,
       "name": "Обмен аминокислот",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 275,
       "hash": "e90194c2e7d3a2d0b329f1fdbf2d64e4c4860ccf5f5b59c0e03c67674f011c43",
       "file": "quizzes/quiz_11552.json",
@@ -172,14 +256,22 @@
     {
       "id": 11419,
       "name": "ЦТ по Биохимии",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 849,
       "hash": "2d2367af50cab9eb39295e6cfbe75de3440153086f2de1b3226ea00dedc16bba",
       "file": "quizzes/quiz_11419.json",
-      "sizeMb": 0.64
+      "sizeMb": 0.63
     },
     {
       "id": 11588,
       "name": "Тема №1. Неминерализованная соединительная ткань",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 136,
       "hash": "bc9616eeacc01d0b8721e5952241fbc448530a80f08df08600d14d213a6877c7",
       "file": "quizzes/quiz_11588.json",
@@ -188,6 +280,10 @@
     {
       "id": 11589,
       "name": "Тема №2. Минерализованная соединительная ткань",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 70,
       "hash": "3f0064b734fc3d67bfdfde8371ef2cf35a0b9c2070f43b82f4ea34cb7179b868",
       "file": "quizzes/quiz_11589.json",
@@ -196,6 +292,10 @@
     {
       "id": 11590,
       "name": "Тема №3. Ремоделирование костной ткани",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 71,
       "hash": "057cd1f94589ff31e1aa843df8e4e3f67b6cef354c90f344578d3a4bb883a3a0",
       "file": "quizzes/quiz_11590.json",
@@ -204,6 +304,10 @@
     {
       "id": 11591,
       "name": "Тема №4. Регуляция ремоделирования, роста и развития костной ткани",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 85,
       "hash": "85177c8d2a386f36e714b0a44f916440058877ee71d19b5537f69933d7f1c47e",
       "file": "quizzes/quiz_11591.json",
@@ -212,6 +316,10 @@
     {
       "id": 11592,
       "name": "Тема №5. Формирование слюнного секрета",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 121,
       "hash": "57be4e3954e6ae75a47b2e1bf0e814fe139553345c89ca7ffe8f6d4b31b84aa4",
       "file": "quizzes/quiz_11592.json",
@@ -220,14 +328,22 @@
     {
       "id": 11593,
       "name": "Тема №6. Белки и ферменты смешанной слюны",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 112,
       "hash": "69e1238e4f63e7b5820c208d8a6ea6b224ddee0565e6f6f855e21817fd30df0d",
       "file": "quizzes/quiz_11593.json",
-      "sizeMb": 0.1
+      "sizeMb": 0.09
     },
     {
       "id": 11594,
       "name": "Тема №7. Защитные системы полости рта",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 38,
       "hash": "79b09454c4c6e4e86b94c39f77a0c47876881efca5cb031714884b9f0b2c3e27",
       "file": "quizzes/quiz_11594.json",
@@ -236,14 +352,22 @@
     {
       "id": 11595,
       "name": "Тема №8. Десневая жидкость",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 134,
       "hash": "3e1846164a57e6b47616957cec5be2504586063bc46a74bc141bc280a1bbcd6c",
       "file": "quizzes/quiz_11595.json",
-      "sizeMb": 0.11
+      "sizeMb": 0.1
     },
     {
       "id": 11596,
       "name": "Тема №9. Зубной камень и воспаление тканей пародонта",
+      "section": "Биохимия",
+      "sectionDescription": "",
+      "course": "2 курс. Стоматологический факультет",
+      "courseDescription": "",
       "totalQuestions": 50,
       "hash": "8c3852dd8696ab622d42b24ff5e40b1a53113b9fc82ffb25ee3a2ce15a3d4200",
       "file": "quizzes/quiz_11596.json",
@@ -252,6 +376,10 @@
     {
       "id": 11571,
       "name": "Гербарий весь",
+      "section": "Ботаника",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 157,
       "hash": "c98d143dd34fb41940a856da1a5113e4779682fa920660b08ecc2d2521966565",
       "file": "quizzes/quiz_11571.json",
@@ -260,6 +388,10 @@
     {
       "id": 11572,
       "name": "Микропрепараты",
+      "section": "Ботаника",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 39,
       "hash": "98b30e6993789a5dec220387cc6b654f402bd7e29aed0177fbc003c7203206c5",
       "file": "quizzes/quiz_11572.json",
@@ -268,6 +400,10 @@
     {
       "id": 11559,
       "name": "Цикл общевоенной подготовки. ЦТ",
+      "section": "Военный учебный центр",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 364,
       "hash": "4f8c209c9f1f2d1349370aa971107bd92831cb08f4b85cb19f9b427b9bd44b8d",
       "file": "quizzes/quiz_11559.json",
@@ -276,6 +412,10 @@
     {
       "id": 11653,
       "name": "Военная тактика",
+      "section": "Военный учебный центр",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 365,
       "hash": "7c780fd0128dd455234e26e72e65d11f3087fa01ba6a733e231cc747fa7cb1e8",
       "file": "quizzes/quiz_11653.json",
@@ -284,6 +424,10 @@
     {
       "id": 11563,
       "name": "Задачи",
+      "section": "Гистология",
+      "sectionDescription": "",
+      "course": "1-ый курс",
+      "courseDescription": "",
       "totalQuestions": 211,
       "hash": "59861ebc4deddac78c9ffe20f84e598ae0f5b624cfb2677e87f60361e3370676",
       "file": "quizzes/quiz_11563.json",
@@ -292,6 +436,10 @@
     {
       "id": 11561,
       "name": "Микрофотографии к экзамену",
+      "section": "Гистология",
+      "sectionDescription": "",
+      "course": "1-ый курс",
+      "courseDescription": "",
       "totalQuestions": 237,
       "hash": "24ef0e31c7b1faa61ba1b905672ad9b60d555c5a6e38b77317f0d661d18b72ff",
       "file": "quizzes/quiz_11561.json",
@@ -300,6 +448,10 @@
     {
       "id": 11562,
       "name": "Препараты",
+      "section": "Гистология",
+      "sectionDescription": "",
+      "course": "1-ый курс",
+      "courseDescription": "",
       "totalQuestions": 130,
       "hash": "68181373f6ac687888e9958d49d22113f7b64d0be36c7cfe3d7fa1e013dee534",
       "file": "quizzes/quiz_11562.json",
@@ -308,14 +460,22 @@
     {
       "id": 11470,
       "name": "Тесты к занятиям",
+      "section": "Гистология",
+      "sectionDescription": "",
+      "course": "1-ый курс",
+      "courseDescription": "",
       "totalQuestions": 981,
       "hash": "5224e48e74e056b21858e2a328e5c686f5a36f6527fb6240b0eddaf30227c4ef",
       "file": "quizzes/quiz_11470.json",
-      "sizeMb": 0.84
+      "sizeMb": 0.83
     },
     {
       "id": 11566,
       "name": "Даты в Истории России",
+      "section": "История",
+      "sectionDescription": "",
+      "course": "1-ый курс. Весенний семестр",
+      "courseDescription": "",
       "totalQuestions": 85,
       "hash": "34c4f304bb9e345d2a32db6e89117238531d5cee639ebe15eac7407673dcd0a2",
       "file": "quizzes/quiz_11566.json",
@@ -324,22 +484,34 @@
     {
       "id": 11442,
       "name": "Билеты для экзамена",
+      "section": "Науки о жизни",
+      "sectionDescription": "",
+      "course": "1 курс. 2-ой семестр",
+      "courseDescription": "",
       "totalQuestions": 227,
       "hash": "950a2b316f644581c4e8d75a2d9e2c5448f70b3b1097135ef2e74c24dbefe38a",
       "file": "quizzes/quiz_11442.json",
-      "sizeMb": 0.38
+      "sizeMb": 0.37
     },
     {
       "id": 11437,
       "name": "Итоговый тест",
+      "section": "Науки о жизни",
+      "sectionDescription": "",
+      "course": "1 курс. 2-ой семестр",
+      "courseDescription": "",
       "totalQuestions": 1048,
       "hash": "8159019cdf714a724746e7df9222d6d4d557dde7bb40d0feed0ed42953a288ab",
       "file": "quizzes/quiz_11437.json",
-      "sizeMb": 0.67
+      "sizeMb": 0.66
     },
     {
       "id": 11445,
       "name": "Тестовые задания для ЦТ",
+      "section": "НИР",
+      "sectionDescription": "",
+      "course": "Основы НИР и проектной деятельности",
+      "courseDescription": "",
       "totalQuestions": 1191,
       "hash": "3b3cf32d34c92fea8918bc98bfe94b6b5560100c40d5771be610bbee5c23ed37",
       "file": "quizzes/quiz_11445.json",
@@ -348,22 +520,34 @@
     {
       "id": 11564,
       "name": "Мышцы",
+      "section": "Нормальная анатомия",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 377,
       "hash": "c38fe2a4c524003e4df9a394ce9e24ca4a7c23f3b8f80f3fbbb167693092ff21",
       "file": "quizzes/quiz_11564.json",
-      "sizeMb": 0.16
+      "sizeMb": 0.15
     },
     {
       "id": 11431,
       "name": "Итоговый тест",
+      "section": "Общая хирургия",
+      "sectionDescription": "",
+      "course": "3 курс",
+      "courseDescription": "",
       "totalQuestions": 3302,
       "hash": "15d9bf6f8e8c4a27d21cacae053636f2bd489a12033ca1127bbf058727648013",
       "file": "quizzes/quiz_11431.json",
-      "sizeMb": 2.27
+      "sizeMb": 2.25
     },
     {
       "id": 11551,
       "name": "Промежуточная аттестация",
+      "section": "Органическая химия",
+      "sectionDescription": "",
+      "course": "1-ый курс",
+      "courseDescription": "",
       "totalQuestions": 432,
       "hash": "e6e8f784497eaa3e6af72b3b863cb7af6774eaf4f96ecd8d92f1f2ef2ca0cb10",
       "file": "quizzes/quiz_11551.json",
@@ -372,6 +556,10 @@
     {
       "id": 11432,
       "name": "Промежуточная аттестация",
+      "section": "Сестринское дело",
+      "sectionDescription": "",
+      "course": "2 курс. Лечебный факультет",
+      "courseDescription": "",
       "totalQuestions": 100,
       "hash": "165ec0b725b64a758ed3d561604e6fa9c8d4dd8475b525b0792ae4cab83114c8",
       "file": "quizzes/quiz_11432.json",
@@ -380,22 +568,34 @@
     {
       "id": 11543,
       "name": "Итоговый тест",
+      "section": "Стоматологическое материаловедение",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 346,
       "hash": "7a19ca79b383e391000b56810449db444b63f7da598c7d22b3813ffd9bdab30e",
       "file": "quizzes/quiz_11543.json",
-      "sizeMb": 0.22
+      "sizeMb": 0.21
     },
     {
       "id": 11465,
       "name": "Итоговый тест для ЦТ",
+      "section": "Топографическая анатомия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 884,
       "hash": "b0c144b1d017a58f0f1d29359e6f82eb4fc6d7ee57710a56f758e398ebfc105c",
       "file": "quizzes/quiz_11465.json",
-      "sizeMb": 0.66
+      "sizeMb": 0.65
     },
     {
       "id": 11621,
       "name": "Топографическая анатомия и\nоперативная хирургия малого таза",
+      "section": "Топографическая анатомия",
+      "sectionDescription": "",
+      "course": "3 курс",
+      "courseDescription": "",
       "totalQuestions": 50,
       "hash": "cc875fe485b2da231681b00bf897334a7fe0ca05095377474f9b01d29def7bc6",
       "file": "quizzes/quiz_11621.json",
@@ -404,6 +604,10 @@
     {
       "id": 11636,
       "name": "Топографическая анатомия и оперативная хирургия шеи",
+      "section": "Топографическая анатомия",
+      "sectionDescription": "",
+      "course": "3 курс",
+      "courseDescription": "",
       "totalQuestions": 55,
       "hash": "7903e018753d894df76ad30d8963e198bc5dd818013cd38cef2b7c2fe6dfb53b",
       "file": "quizzes/quiz_11636.json",
@@ -412,6 +616,10 @@
     {
       "id": 11420,
       "name": "Итоговое тестирование",
+      "section": "Управление сестринской деятельностью и социальной работой",
+      "sectionDescription": "",
+      "course": "Практикум по первой помощи",
+      "courseDescription": "",
       "totalQuestions": 279,
       "hash": "0ec4b5f46d09c3fb40f396340b8eea181b6e80b5fbe9a4b1e1c59a27fe259b53",
       "file": "quizzes/quiz_11420.json",
@@ -420,6 +628,10 @@
     {
       "id": 11585,
       "name": "Адреноблокаторы",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 288,
       "hash": "83ec07ebdcbdb2d49a9a305b84da683b5e30ee7425c8646e73d44b166b23cd4a",
       "file": "quizzes/quiz_11585.json",
@@ -428,6 +640,10 @@
     {
       "id": 11426,
       "name": "Адреномиметики",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 173,
       "hash": "af25fed0e55bec415029f2b3705e5b4bf82dd975e2c783a51eb2d5b200b87fc2",
       "file": "quizzes/quiz_11426.json",
@@ -436,6 +652,10 @@
     {
       "id": 11605,
       "name": "Болеутоляющие (анальгезирующие) средства",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 142,
       "hash": "83ccc2b7b3d2d625f9f65adbbffaa72acffea99f16b465d7ea57f45cec4fffbc",
       "file": "quizzes/quiz_11605.json",
@@ -444,6 +664,10 @@
     {
       "id": 11579,
       "name": "Общая фармакология",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 248,
       "hash": "0d22bb10df75df4746126be64ca3f59b6469dfc35fdc1c6dae6ca48713a98538",
       "file": "quizzes/quiz_11579.json",
@@ -452,6 +676,10 @@
     {
       "id": 11638,
       "name": "Пептидные гормоны, их синтетические аналоги, заместители и антагонисты",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 234,
       "hash": "afe38ad18325cca173096827af310ce5134ac8e6890ac5059dbf436c91a7f4ff",
       "file": "quizzes/quiz_11638.json",
@@ -460,6 +688,10 @@
     {
       "id": 11421,
       "name": "Психотропные средства 1",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 140,
       "hash": "7c762724a569719a6c8a66c72f43044c00156a22c1acf9314452a517ae5d716a",
       "file": "quizzes/quiz_11421.json",
@@ -468,6 +700,10 @@
     {
       "id": 11422,
       "name": "Психотропные средства 2",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 133,
       "hash": "be9662cd8d5d9fc6287614135ff23896ef5254def4a329a0c088d56f7c2a603a",
       "file": "quizzes/quiz_11422.json",
@@ -476,6 +712,10 @@
     {
       "id": 11601,
       "name": "Рубежный контоль 1",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 869,
       "hash": "19844a97621edde7df2550391444756205b1a08b001978880fc980aec6965c99",
       "file": "quizzes/quiz_11601.json",
@@ -484,6 +724,10 @@
     {
       "id": 11607,
       "name": "Рубежный контроль 2",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 540,
       "hash": "66eb13211a51bddfb9581563280ace7a89616ae98b1ec983e1376fbf0d300437",
       "file": "quizzes/quiz_11607.json",
@@ -492,6 +736,10 @@
     {
       "id": 11424,
       "name": "Снотворные, противопарĸинсоничесĸие и противоэпилептичесĸие средства. Общие анестетиĸи.",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 130,
       "hash": "588a7053374f369fd8a7227f2bf0614b66e5f34be67ce9deb0f33f4bcd389276",
       "file": "quizzes/quiz_11424.json",
@@ -500,6 +748,10 @@
     {
       "id": 11639,
       "name": "Стероидные гормоны, их синтетичесĸие аналоги, заместители и антагонисты",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 231,
       "hash": "b3a89aebe88d71caf2c789ed44524873c36c4cc02265c036de67dae14d37269d",
       "file": "quizzes/quiz_11639.json",
@@ -508,6 +760,10 @@
     {
       "id": 11425,
       "name": "Холиноблоĸаторы",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 222,
       "hash": "3932b6fdc7b184530d4e2be740a2735afc6d72cbaeb1f93aa3e88325bdc19813",
       "file": "quizzes/quiz_11425.json",
@@ -516,6 +772,10 @@
     {
       "id": 11423,
       "name": "Холиномиметики",
+      "section": "Фармакология",
+      "sectionDescription": "",
+      "course": "Осенний семестр",
+      "courseDescription": "",
       "totalQuestions": 186,
       "hash": "c733b9a5c99e57afee0e230fd7304b569d23f7c6311e21aa585bab624eef8b56",
       "file": "quizzes/quiz_11423.json",
@@ -524,88 +784,38 @@
     {
       "id": 11436,
       "name": "Физиология. Все темы",
+      "section": "Физиология",
+      "sectionDescription": "",
+      "course": "1 - 2 курс",
+      "courseDescription": "",
       "totalQuestions": 3014,
       "hash": "f35264095f60962cbf901acacfb888550679a76bf0bbcdb1ebe5556b99c5a5f0",
       "file": "quizzes/quiz_11436.json",
-      "sizeMb": 2.29
+      "sizeMb": 2.27
     },
     {
       "id": 11476,
       "name": "ЦТ по Философии",
+      "section": "Философия",
+      "sectionDescription": "",
+      "course": "2 курс",
+      "courseDescription": "",
       "totalQuestions": 1002,
       "hash": "803116fce316000fdbf43d4682e20396c8096d2208dd0c6a6b57e7c8625a73e7",
       "file": "quizzes/quiz_11476.json",
-      "sizeMb": 0.64
+      "sizeMb": 0.63
     },
     {
       "id": 11483,
       "name": "Итоговое тестирование по ХБЭ",
+      "section": "Химия биогенных элементов",
+      "sectionDescription": "",
+      "course": "1 курс",
+      "courseDescription": "",
       "totalQuestions": 349,
       "hash": "f344e87aeec7c6441ccd6e6308a632cca952ca301a542b2f640d1af587c23614",
       "file": "quizzes/quiz_11483.json",
-      "sizeMb": 0.2
-    }
-  ],
-  "learningModules": [
-    {
-      "id": 4,
-      "name": "Все микроорганизмы. Кратко",
-      "description": "37 бактерий и 9 вирусов. Если нужно добавить - пишите!",
-      "contentHash": "c9f38cd274e569efc3c4c93dd6899dcca684d18cbb6b7988a8268604b29ba60e"
-    },
-    {
-      "id": 9,
-      "name": "Экзаменационные вопросы по микробиологии",
-      "description": "Лечебное дело",
-      "contentHash": "3ae1570ebe166c6417d3b02dc8b250e07eb434e1acc5ef9ba24911ad63dd2f46"
-    },
-    {
-      "id": 7,
-      "name": "Экзаменационные задачи по микробиологии",
-      "description": null,
-      "contentHash": "944e55119efcd8f42899922b957e4cefa4b6aa6a4b4669d9a91099c44a1eec12"
-    },
-    {
-      "id": 6,
-      "name": "Экзаменационные вопросы по гистологии",
-      "description": "Краткий разбор вопросов. Если будут замечания или дополнения - пишите!",
-      "contentHash": "637dc72ea3f8f82ffe5b8841090afdb1d26f23c0a1bf894e761976f19f67dd7b"
-    },
-    {
-      "id": 1,
-      "name": "Экзаменационные вопросы по истории",
-      "description": "Вопросы и краткие ответы. Добавлено 40 билетов 2026 г.",
-      "contentHash": "bcddd769fbed2ade017998d3c3111673b53f048261c6c3833e067b8a89a69ce8"
-    },
-    {
-      "id": 13,
-      "name": "1-ый коллоквиум",
-      "description": "Доступна подписка начиная с версии приложения 1.9.0",
-      "contentHash": "7502d8ba3c22e679121c678f57d27fcba02d6355f684ad1e35cc7ad3b798b11f"
-    },
-    {
-      "id": 10,
-      "name": "Ситуационные задачи по анатомии",
-      "description": null,
-      "contentHash": "3af9518b13536154544d3936cb3d4106eb1f2e7ccfb98e2a2950fb596855ce46"
-    },
-    {
-      "id": 5,
-      "name": "Экзаменационные вопросы по анатомии",
-      "description": "Только вопросы с билетами (которые имеются на данный момент)",
-      "contentHash": "060b1e78119dc9636caa6918efc0325c138cda23a2f5fdbf8cacf7d9a080c56d"
-    },
-    {
-      "id": 8,
-      "name": "Экзаменационные вопросы по анатомии (стоматологический факультет)",
-      "description": null,
-      "contentHash": "7cadab861f3788093d66b53790a46a729cba4e31ab5baca350e8580504440b07"
-    },
-    {
-      "id": 14,
-      "name": "Задачи по темам \"Почки\" и \"Печень\"",
-      "description": null,
-      "contentHash": "3595ea1bf8fe77c5b5b8f3f02015bd3ab4967bea019c5669b99e972d4253b000"
+      "sizeMb": 0.19
     }
   ]
 }
