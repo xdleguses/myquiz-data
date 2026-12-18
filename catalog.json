@@ -816,6 +816,17 @@
       "hash": "f344e87aeec7c6441ccd6e6308a632cca952ca301a542b2f640d1af587c23614",
       "file": "quizzes/quiz_11483.json",
       "sizeMb": 0.19
+    },
+    {
+      "id": 15108,
+      "name": "QA MyQuiz",
+      "description": "Техническая проверка модерации. Закрыть без слияния.",
+      "section": "QA",
+      "course": "QA",
+      "totalQuestions": 5,
+      "hash": "45c9eb394d8e",
+      "file": "quizzes/quiz_15108.json",
+      "sizeMb": 0.003
     }
   ]
 }

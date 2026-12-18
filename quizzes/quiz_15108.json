@@ -1,0 +1,138 @@
+{
+  "id": 15108,
+  "name": "QA MyQuiz",
+  "section": "QA",
+  "course": "QA",
+  "description": "Техническая проверка модерации. Закрыть без слияния.",
+  "topics": [],
+  "explanations": {},
+  "questions": [
+    {
+      "id": 1510800001,
+      "quizId": 15108,
+      "index": 1,
+      "text": "Сколько будет 2 + 2?",
+      "questionType": "SINGLE",
+      "hint": null,
+      "topicIds": [],
+      "explanationIds": [],
+      "answers": [
+        {
+          "id": 1510800002,
+          "text": "4",
+          "status": 1,
+          "type": null
+        },
+        {
+          "id": 1510800003,
+          "text": "5",
+          "status": 0,
+          "type": null
+        }
+      ]
+    },
+    {
+      "id": 1510800004,
+      "quizId": 15108,
+      "index": 2,
+      "text": "Выберите чётные числа",
+      "questionType": "MULTI",
+      "hint": null,
+      "topicIds": [],
+      "explanationIds": [],
+      "answers": [
+        {
+          "id": 1510800005,
+          "text": "2",
+          "status": 1,
+          "type": null
+        },
+        {
+          "id": 1510800006,
+          "text": "3",
+          "status": 0,
+          "type": null
+        },
+        {
+          "id": 1510800007,
+          "text": "4",
+          "status": 1,
+          "type": null
+        }
+      ]
+    },
+    {
+      "id": 1510800008,
+      "quizId": 15108,
+      "index": 3,
+      "text": "Введите результат 3 + 3 цифрой",
+      "questionType": "INPUT",
+      "hint": null,
+      "topicIds": [],
+      "explanationIds": [],
+      "answers": [
+        {
+          "id": 1510800009,
+          "text": "6",
+          "status": 1,
+          "type": null
+        }
+      ]
+    },
+    {
+      "id": 1510800010,
+      "quizId": 15108,
+      "index": 4,
+      "text": "Расположите числа по возрастанию",
+      "questionType": "ORDER",
+      "hint": null,
+      "topicIds": [],
+      "explanationIds": [],
+      "answers": [
+        {
+          "id": 1510800011,
+          "text": "1",
+          "status": 1,
+          "type": null
+        },
+        {
+          "id": 1510800012,
+          "text": "2",
+          "status": 2,
+          "type": null
+        },
+        {
+          "id": 1510800013,
+          "text": "3",
+          "status": 3,
+          "type": null
+        }
+      ]
+    },
+    {
+      "id": 1510800014,
+      "quizId": 15108,
+      "index": 5,
+      "text": "Сопоставьте числа и слова",
+      "questionType": "MATCHING",
+      "hint": null,
+      "topicIds": [],
+      "explanationIds": [],
+      "answers": [
+        {
+          "id": 1510800015,
+          "text": "{\"left\": \"1\", \"right\": \"один\"}",
+          "status": 1,
+          "type": null
+        },
+        {
+          "id": 1510800016,
+          "text": "{\"left\": \"2\", \"right\": \"два\"}",
+          "status": 1,
+          "type": null
+        }
+      ]
+    }
+  ],
+  "hash": "45c9eb394d8e"
+}
