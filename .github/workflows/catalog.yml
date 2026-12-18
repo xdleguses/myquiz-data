@@ -1,0 +1,35 @@
+﻿name: Проверка каталога MyQuiz
+
+on:
+  push:
+    paths: ['catalog.json', 'quizzes/**', 'images/**', 'modules/**', 'tools/**', '.github/workflows/catalog.yml']
+  pull_request:
+    paths: ['catalog.json', 'quizzes/**', 'images/**', 'modules/**', 'tools/**', '.github/workflows/catalog.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Проверить каталог, вопросы и изображения
+        run: |
+          set -o pipefail
+          python tools/audit_all_quizzes.py --baseline tools/known_issues.csv --csv issues.csv | tee audit.log
+      - name: Сохранить отчёт
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: catalog-audit
+          path: |
+            issues.csv
+            audit.log
