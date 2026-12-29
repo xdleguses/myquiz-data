@@ -816,6 +816,17 @@
       "hash": "f344e87aeec7c6441ccd6e6308a632cca952ca301a542b2f640d1af587c23614",
       "file": "quizzes/quiz_11483.json",
       "sizeMb": 0.19
+    },
+    {
+      "id": 17467,
+      "name": "Обращение лекарственных препаратов в России",
+      "description": "Биотехнология",
+      "section": "Обращение лекарственных препаратов в России",
+      "course": "2",
+      "totalQuestions": 200,
+      "hash": "df9a44e8a456",
+      "file": "quizzes/quiz_17467.json",
+      "sizeMb": 0.213
     }
   ]
 }
